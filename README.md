@@ -4,7 +4,7 @@ Bem vindo ao projeto **Seoul Bike Sharing Demand**!
 
 Neste projeto iremos realizar uma análise exploratoria, estatistica e preditiva com Análise de Dados,ultilizando a linguagem de programação Python. O banco a ser estudado é o **SeoulBikeData**, que tem informações sobre o compartilhamento de bicicletas alugadas na cidade de Seoul - Coreia do Sul. Bora!
 
-Neste projeto, será possivel analisar dados como:
+Neste projeto, será possivel estudar questionamentos como:
 
 * Demanda em relação a estação
 
