@@ -4,27 +4,25 @@ Bem vindo ao projeto **Seoul Bike Sharing Demand**!
 
 Neste projeto iremos realizar uma análise exploratoria, estatistica e preditiva com Análise de Dados,ultilizando a linguagem de programação Python. O banco a ser estudado é o **SeoulBikeData**, que tem informações sobre o compartilhamento de bicicletas alugadas na cidade de Seoul - Coreia do Sul. Bora!
 
-Neste projeto, será possivel estudar questionamentos como:
+### 🎯 Principais perguntas respondidas na análise:
 
-* Demanda em relação a estação
+* **Sazonalidade e clima:** Como a demanda varia ao longo dos meses e das estações do ano?
+* **Comportamento operacional:** Qual é o impacto dos feriados e dos dias úteis na rotina de uso das bicicletas?
+* **Previsão de demanda:** Como os modelos estatísticos projetam a demanda para os próximos 30 dias?
+  
+### 🛠️ E COMO ISSO É FEITO? 
 
-* Média de aluguéis por ano 
+Com base nos dados, usando análises e estatísticas para entender o uso atual das bicicletas e prever necessidades.
 
-* Dias da semana de pico
+Cada etapa está detalhada no arquivo notebook!
 
-## E COMO ISSO É FEITO?
-
-A partir da base dados, utilizando técnicas de análise de dados junto a estatística, é possivel captar informações que ira sinalizar o que esta sendo feito e apontar para as necessidades futuras.
-
-Cada etapa está detalhada no notebook!
-
-## COMO EXECUTAR O ARQUIVO:
+### 💻 COMO EXECUTAR O ARQUIVO:
 
 1. Clone este repositório ou baixe os arquivos para uma pasta local.
 
-2.  Abra o .ipynb no VSCode ou Jupyter e execute todas as células.
+2.  Abra o `.ipynb` no VSCode ou Jupyter e execute todas as células.
 
-3. ATENÇÃO: Pode ser necessario baixar localmente em sua máquina algumas bibliotecas que estão importadas no arquivo.
+3. ATENÇÃO: Pode ser necessario baixar localmente em sua máquina as bibliotecas que estão importadas no arquivo.
 
 
 
