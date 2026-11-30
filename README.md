@@ -20,11 +20,11 @@ Cada etapa está detalhada no notebook!
 
 ## COMO EXECUTAR O ARQUIVO:
 
-    1. Clone este repositório ou baixe os arquivos para uma pasta local.
+1. Clone este repositório ou baixe os arquivos para uma pasta local.
 
-    2.  Abra o .pynb no VSCode ou Jupter e execute todas as células.
+2.  Abra o .pynb no VSCode ou Jupter e execute todas as células.
 
-    3. ATENÇÃO: Pode ser necessario baixar localmente em sua máquina algumas bibliotecas que estão importadas no arquivo.
+3. ATENÇÃO: Pode ser necessario baixar localmente em sua máquina algumas bibliotecas que estão importadas no arquivo.
 
 
 
